@@ -1,16 +1,16 @@
 metadata:
-  last_updated: '2026-08-24'
+  last_updated: '2026-12-17'
 papers:
   clymhpMAAAAJ:9yKSN-GCB0IC:
-    citations: 7
+    citations: 8
     title: Advance Predictions of critical digressions in a noisy industrial process-performance of Extreme Learning Machines versus Artificial Neural Networks
     year: '2018'
   clymhpMAAAAJ:Tyk-4Ss8FVUC:
-    citations: 5
+    citations: 8
     title: 'Co-designing with multiple stakeholders and datasets: a community-centered process to understand youth deviance in the Italian City of Turin'
     year: '2025'
   clymhpMAAAAJ:UeHWp8X0CEIC:
-    citations: 342
+    citations: 500
     title: 'Generative AI literacy: Twelve defining competencies'
     year: '2025'
   clymhpMAAAAJ:YsMSGLbcyi4C:
@@ -29,6 +29,10 @@ papers:
     citations: 0
     title: Searching for visual patterns in a children's drawings collection
     year: '2022'
+  clymhpMAAAAJ:roLk4NBRz8UC:
+    citations: 0
+    title: 'Plausible but Wrong: A Statistical Evaluation of GPT Models on High-Stakes Migration Statistics'
+    year: '2026'
   clymhpMAAAAJ:u-x6o8ySG0sC:
     citations: 1
     title: 'Magnetic Metamaterials: A comparative study of resonator geometry and metal conductivity'
