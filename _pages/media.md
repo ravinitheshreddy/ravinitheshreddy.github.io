@@ -17,8 +17,10 @@ Articles I have authored and public conversations I have contributed to, includi
 <div class="projects">
   <div class="row row-cols-1 row-cols-md-2">
     {% assign entries = site.media | where: "category", "contributions" | where_exp: "item", "item.visible != false" | sort: "media_date", "first" | reverse %}
-    {% for project in entries %}
-      {% include projects_horizontal.liquid %}
+    {% for entry in entries %}
+      {% include media_card.liquid entry=entry %}
+    {% else %}
+      <div class="col"><p>No entries yet.</p></div>
     {% endfor %}
   </div>
 </div>
@@ -32,8 +34,10 @@ News, research spotlights, and other media features about my research and profes
 <div class="projects">
   <div class="row row-cols-1 row-cols-md-2">
     {% assign entries = site.media | where: "category", "coverage" | where_exp: "item", "item.visible != false" | sort: "media_date", "first" | reverse %}
-    {% for project in entries %}
-      {% include projects_horizontal.liquid %}
+    {% for entry in entries %}
+      {% include media_card.liquid entry=entry %}
+    {% else %}
+      <div class="col"><p>No entries yet.</p></div>
     {% endfor %}
   </div>
 </div>

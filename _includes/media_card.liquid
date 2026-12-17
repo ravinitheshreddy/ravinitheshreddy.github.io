@@ -1,0 +1,52 @@
+{% assign media_item = include.entry %}
+{% assign media_type = media_item.type | default: 'media' | downcase | strip %}
+{% assign media_label = media_type | replace: '_', ' ' | replace: '-', ' ' | capitalize %}
+{% assign media_icon = 'fa-file-lines' %}
+{% assign media_action = 'View' %}
+{% case media_type %}
+  {% when 'article' %}
+    {% assign media_icon = 'fa-pen' %}
+    {% assign media_action = 'Read article' %}
+  {% when 'podcast' %}
+    {% assign media_icon = 'fa-microphone' %}
+    {% assign media_action = 'Listen to podcast' %}
+  {% when 'interview' %}
+    {% assign media_icon = 'fa-comments' %}
+    {% assign media_action = 'Read interview' %}
+  {% when 'video' %}
+    {% assign media_icon = 'fa-circle-play' %}
+    {% assign media_action = 'Watch video' %}
+  {% when 'talk' %}
+    {% assign media_icon = 'fa-person-chalkboard' %}
+    {% assign media_action = 'View talk' %}
+  {% when 'panel' %}
+    {% assign media_icon = 'fa-users' %}
+    {% assign media_action = 'View panel' %}
+  {% when 'news' %}
+    {% assign media_icon = 'fa-newspaper' %}
+    {% assign media_action = 'Read news' %}
+  {% when 'press' %}
+    {% assign media_icon = 'fa-tower-broadcast' %}
+    {% assign media_action = 'Read coverage' %}
+  {% when 'profile' %}
+    {% assign media_icon = 'fa-id-card' %}
+    {% assign media_action = 'View profile' %}
+{% endcase %}
+
+<div class="col mb-4">
+  <a href="{{ media_item.redirect | escape }}">
+    <div class="card h-100 hoverable">
+      <div class="card-body" style="display: flex; flex-direction: column; height: 100%; box-sizing: border-box;">
+        <div style="display: flex; align-items: center; gap: 0.55rem; margin-bottom: 0.65rem;">
+          <i class="fa-solid {{ media_icon }}" aria-hidden="true" style="color: var(--global-theme-color); font-size: 1.2rem;"></i>
+          <span style="font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;">{{ media_label | escape }}</span>
+        </div>
+        <h3 class="card-title" style="font-size: 1.1rem; line-height: 1.4; margin-bottom: 0.5rem;">{{ media_item.title | escape }}</h3>
+        <p class="card-text" style="font-size: 0.9rem; margin-bottom: 0.8rem;">{{ media_item.description | escape }}</p>
+        <span style="margin-top: auto; color: var(--global-theme-color); font-size: 0.8rem; font-weight: 500;">
+          {{ media_action }} <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true" style="font-size: 0.75em;"></i>
+        </span>
+      </div>
+    </div>
+  </a>
+</div>
