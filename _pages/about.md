@@ -17,8 +17,6 @@ announcements:
   enabled: true # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
   limit: # leave blank to include all the news in the `_news` folder
-
-
 # latest_posts:
 #   enabled: true
 #   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
@@ -31,6 +29,6 @@ My research focuses on participatory AI, human–AI interaction, and AI literacy
 
 I welcome collaborations with researchers, public institutions, and civil society organizations. I also supervise semester and thesis projects in my research areas.
 
-### Background
+#### Background
 
 I was a research intern in the Social and Responsible AI team at Nokia Bell Labs in Cambridge, UK, in 2026. Before my PhD, I completed a [Digital Humanities](https://www.epfl.ch/education/master/programs/digital-humanities/) master at EPFL and interned at the [Institut national d'histoire de l'art](https://inha.fr/fr/index.html), Paris for the [Richelieu. Histoire du quartier](https://www.inha.fr/fr/recherche/le-departement-des-etudes-et-de-la-recherche/domaines-de-recherche/histoire-des-collections-histoire-des-institutions-artistiques-et-culturelles-economie-de-l-art/richelieu-histoire-du-quartier.html) program. I previously worked as a Data Scientist at [Ground Inc.](https://en.groundinc.co.jp/) in Tokyo and hold a [Computer Science](https://www.mahindrauniversity.edu.in/programs/b-tech/computer-science-engineering/) bachelor's from [Mahindra École Centrale](https://www.mahindrauniversity.edu.in/schools/school-of-engineering).
