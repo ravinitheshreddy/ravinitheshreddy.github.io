@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Presented and won the Best Paper Award at ACM C&T 2025 in Siegen, Germany for [`Co-Designing with Multiple Stakeholders and Datasets`](https://arxiv.org/abs/2510.21467) paper.
+🏆 Presented and won the Best Paper Award at ACM C&T 2025 in Siegen, Germany for [`Co-Designing with Multiple Stakeholders and Datasets`](https://arxiv.org/abs/2510.21467) paper.
